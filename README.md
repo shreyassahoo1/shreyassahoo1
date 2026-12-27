@@ -21,7 +21,7 @@ Driven by curiosity, execution, and long-term value creation.
 
 ##  Connect with me
 
-🔗 LinkedIn: https://www.linkedin.com/in/shreyas-sahoo-6b4782317/
+🔗 LinkedIn: https://www.linkedin.com/in/shreyas-sahoo1/
 
 ##  
 
